@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy – Oddmorrow Live</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="tr" href="../privacy.html">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><span class="logo">O</span>Oddmorrow Live</a>
+<nav><a href="./">Home</a><a class="on" href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a class="lang" href="../privacy.html">TR</a></nav>
+</div></header>
+<main class="doc"><div class="wrap">
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: December 3, 2026</p>
+
+<p>This policy explains what personal data we collect when you use the Oddmorrow Live desktop app and the servers behind it (together, the “Service”), why we collect it, how long we keep it and what your rights are. The data controller is the Oddmorrow Live team. You can reach us at <a href="mailto:tpehlivan10@gmail.com">tpehlivan10@gmail.com</a>.</p>
+
+<div class="toc"><ol>
+<li><a href="#collect">Data we collect</a></li>
+<li><a href="#google">Sign in with Google</a></li>
+<li><a href="#tiktok">TikTok LIVE data</a></li>
+<li><a href="#use">How we use data</a></li>
+<li><a href="#share">Sharing</a></li>
+<li><a href="#retention">Retention</a></li>
+<li><a href="#security">Security</a></li>
+<li><a href="#rights">Your rights</a></li>
+<li><a href="#age">Age requirement</a></li>
+<li><a href="#changes">Changes and contact</a></li>
+</ol></div>
+
+<h2 id="collect">1. Data we collect</h2>
+<table>
+<tr><th>Data</th><th>Details</th></tr>
+<tr><td>Account data</td><td>Username, display name, email address, password (only a one-way PBKDF2 hash; the password itself is never stored), account role (publisher/admin), premium status and end date, account creation and last sign-in times.</td></tr>
+<tr><td>Google profile data</td><td>If you sign in with Google: your Google account ID, email address, name and profile picture (see <a href="#google">section 2</a>).</td></tr>
+<tr><td>Device data</td><td>Your account is bound to one Windows PC and one mobile device. For this we receive the device platform (Windows/Android/iOS), the device name (e.g. the computer name), a random device ID created by the app, and a hardware ID (on Windows derived from the MachineGuid and the system volume serial number). Device and hardware IDs are stored on our servers only as SHA‑256 hashes. MAC addresses are not used.</td></tr>
+<tr><td>Session data</td><td>Refresh tokens (hashed only), the device a session was opened on and usage times.</td></tr>
+<tr><td>Play sessions</td><td>Which game and version you launched, start/end time and session status (running, closed, crashed, etc.).</td></tr>
+<tr><td>Technical events</td><td>Error and event codes reported by the app, with the related game and app version, used to fix problems.</td></tr>
+<tr><td>Admin audit records</td><td>An audit trail of actions administrators take on your account (granting premium, resetting devices or passwords, etc.).</td></tr>
+<tr><td>Server logs</td><td>Short-lived server logs that may include IP addresses and request details, for security and operation of the Service.</td></tr>
+</table>
+<p>The app also stores, locally on your PC, session tokens (encrypted with Windows DPAPI), downloaded games and app logs. These files stay on your computer.</p>
+<p>We do not collect advertising IDs and we do not use third-party advertising or analytics tools.</p>
+
+<h2 id="google">2. Sign in with Google</h2>
+<p>If you choose “Sign in with Google”, we request only the <code>openid</code>, <code>email</code> and <code>profile</code> scopes. This gives us your Google account ID, email address, name and profile picture. We use this information only to identify you, create your account or link it to your existing account, and show your name in the app.</p>
+<p>We never see your Google password. We do not access your Gmail, Drive, contacts or any other Google data.</p>
+<div class="note">Oddmorrow Live's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not sell Google user data, use it for advertising, or use it to train AI models.</div>
+
+<h2 id="tiktok">3. TikTok LIVE data</h2>
+<p>To connect a game to your TikTok LIVE stream you only enter the TikTok username that is streaming. <strong>We never ask for your TikTok password</strong> and we never sign in to your TikTok account.</p>
+<p>Our server connects to that username's public LIVE stream and relays stream events (chat comments, likes, follows, shares, gifts, viewer count) to the game on your PC in real time. These events may include the viewer's TikTok username, nickname and profile picture URL. The connection is made through an open-source library and a third-party signing service; the signing service receives only the stream username and connection parameters.</p>
+<p>Stream events are only relayed; <strong>they are not stored on our servers</strong>. The game uses them to display on screen and they do not persist after the game closes. This feature is available only to premium members, on the Windows PC bound to their account.</p>
+<p>Oddmorrow Live is not affiliated with or endorsed by TikTok or ByteDance.</p>
+
+<h2 id="use">4. How we use data</h2>
+<ul>
+<li>To create your account, let you sign in and keep it secure.</li>
+<li>To enforce the device-binding rule (one PC and one mobile device per account) and prevent account sharing.</li>
+<li>To verify your premium membership and let you download and launch games.</li>
+<li>To relay TikTok LIVE interactions to the game.</li>
+<li>To fix errors, improve the Service and detect abuse.</li>
+<li>To answer your support requests.</li>
+</ul>
+<p>Our legal bases are performance of a contract, our legitimate interests (security and abuse prevention) and, where required, legal obligations (GDPR Art. 6(1)(b), (c), (f); Turkish KVKK Art. 5(2)).</p>
+
+<h2 id="share">5. Sharing</h2>
+<p>We do not sell or rent your personal data. We share it only with:</p>
+<ul>
+<li>Hosting and infrastructure providers that run the Service on our behalf and under our instructions.</li>
+<li>The signing service described above, for TikTok LIVE connections (stream username only).</li>
+<li>Competent authorities where required by law.</li>
+</ul>
+<p>Our providers' servers may be located outside your country; where data is transferred internationally, appropriate safeguards are applied.</p>
+
+<h2 id="retention">6. Retention</h2>
+<table>
+<tr><th>Data</th><th>Period</th></tr>
+<tr><td>Account, Google profile and device data</td><td>While your account is open; removed when the account is deleted.</td></tr>
+<tr><td>Play sessions</td><td>180 days</td></tr>
+<tr><td>Technical events</td><td>90 days</td></tr>
+<tr><td>Expired session tokens</td><td>30 days after expiry</td></tr>
+<tr><td>TikTok LIVE events</td><td>Not stored; relayed in real time only</td></tr>
+<tr><td>Admin audit records</td><td>As long as needed for security and disputes</td></tr>
+</table>
+
+<h2 id="security">7. Security</h2>
+<p>All connections are encrypted with HTTPS/TLS. Passwords are hashed with PBKDF2; session tokens and device IDs are hashed with SHA‑256. Session tokens on your PC are encrypted with Windows DPAPI. No system is perfectly secure; if we become aware of a breach we will notify you as required by law.</p>
+
+<h2 id="rights">8. Your rights</h2>
+<p>Under the GDPR and Turkish KVKK (Art. 11) you have the right to access your data, ask for it to be corrected, deleted or restricted, object to processing and receive a copy of your data. You can remove the Google connection at any time in your <a href="https://myaccount.google.com/permissions" rel="noopener">Google account permissions</a>.</p>
+<p><strong>Account and data deletion:</strong> email <a href="mailto:tpehlivan10@gmail.com">tpehlivan10@gmail.com</a> from the address linked to your account. We complete requests within 30 days. You may also complain to your local data protection authority.</p>
+
+<h2 id="age">9. Age requirement</h2>
+<p>The Service is for users aged 18 and over (TikTok LIVE also requires an adult account). We do not knowingly collect data from anyone under 18 and will delete such accounts when we learn of them.</p>
+
+<h2 id="changes">10. Changes and contact</h2>
+<p>We may update this policy; we will announce significant changes in the app or on this page. Questions: <a href="mailto:tpehlivan10@gmail.com">tpehlivan10@gmail.com</a></p>
+</div></main>
+<footer><div class="wrap">
+<span>© 2026 Oddmorrow Live</span>
+<span><a href="./">Home</a> · <a href="terms.html">Terms of Use</a> · <a href="../privacy.html">Türkçe</a></span>
+</div></footer>
+</body></html>
